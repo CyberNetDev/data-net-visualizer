@@ -1,0 +1,25 @@
+{
+  "name": "data-net-visualizer",
+  "version": "3.0.0",
+  "description": "DHIS2 Data Visualizer-style charts, dashboards, pivot tables and maps for ODK Central, IASO, CommCare HQ, DHIS2 and mSupply, with accounts, rights and scheduled refreshes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/unit.test.js test/connectors.test.js test/app.test.js",
+    "sim:odk": "node test/sim-odk.js",
+    "sim:iaso": "node test/sim-iaso.js",
+    "sim:commcare": "node test/sim-commcare.js",
+    "sim:dhis2": "node test/sim-dhis2.js",
+    "sim:msupply": "node test/sim-msupply.js",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d",
+    "docker:logs": "docker compose logs -f"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "graphql": "^16.9.0"
+  }
+}
